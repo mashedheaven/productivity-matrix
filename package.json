@@ -1,0 +1,25 @@
+{
+  "name": "productivity-matrix",
+  "version": "1.0.0",
+  "description": "Bus Maintenance Technician Productivity Management System — Analyze employee data and derive productivity insights based on configurable matrix weights.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "productivity",
+    "matrix",
+    "employee",
+    "analytics",
+    "maintenance",
+    "technician"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "multer": "^1.4.5-lts.1"
+  }
+}

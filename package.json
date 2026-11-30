@@ -1,25 +1,36 @@
 {
   "name": "productivity-matrix",
-  "version": "1.0.0",
-  "description": "Bus Maintenance Technician Productivity Management System — Analyze employee data and derive productivity insights based on configurable matrix weights.",
-  "main": "server.js",
+  "private": true,
+  "version": "2.0.0",
+  "description": "A configurable, multi-metric workforce productivity scorecard. Import your own work logs, tasks and incidents; everything is processed locally in the browser.",
+  "type": "module",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js"
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc -b"
   },
-  "keywords": [
-    "productivity",
-    "matrix",
-    "employee",
-    "analytics",
-    "maintenance",
-    "technician"
-  ],
-  "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
-    "cors": "^2.8.5",
-    "express": "^4.21.0",
-    "multer": "^1.4.5-lts.1"
+    "clsx": "^2.1.1",
+    "idb-keyval": "^6.3.0",
+    "lucide-react": "^1.84.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }

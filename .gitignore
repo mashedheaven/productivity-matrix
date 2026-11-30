@@ -1,28 +1,35 @@
 # Dependencies
 node_modules/
 
-# Uploaded files
-uploads/
+# Build output
+dist/
+*.tsbuildinfo
 
-# OS files
+# Real-world data must never be committed. Import it in the app instead
+# (it stays in your browser). Only synthetic demo data lives in the repo.
+*.xlsx
+*.xlsm
+*.xls
+*.XLSX
+*.csv
+!templates/*.csv
+data/
+uploads/
+private/
+
+# OS / IDE
 .DS_Store
 Thumbs.db
-
-# IDE
 .vscode/
 .idea/
 
-# Build artifacts
-dist/
-*.exe
-
 # Environment
 .env
-.env.local
+.env.*
 
 # Logs
 *.log
 npm-debug.log*
 
-# Old development folder (remove after confirming new app works)
-Webdev/
+# Local tool config
+.claude/
